@@ -52,7 +52,7 @@ Heros of Jin Yong 3D Remastered is an open world RPG game with turn-based battle
   - [ ] Update all icons for items with our new style
   - [ ] Reproduce the animation for the opening scene
   - [x] Paint the final scene drawing
-  - [x] Martial arts Effects Animation modification
+  - [x] Martial arts effects animation modification
 - [x] Stylish shading effect implementation
 - [x] Basic system implementation , including map, items, character and combat, etc. 
 - [x] Support script instruction system, support visual script editor system
@@ -64,18 +64,18 @@ Heros of Jin Yong 3D Remastered is an open world RPG game with turn-based battle
 - [ ] Provide multiplayer combat mode,  online game examples and demo
 
 ## Details of implement
+* The core process is driven by script. It supports Lua and visual editing modes, which is very convenient for programming extension instructions
+* Logical configuration data is stored using ScriptableObject and provides an ODIN-based visual editing environment. It’s a WYSIWYG model, which means every change of configuration data can be reflected in the game without restarting the game
+* For Chess mode, this framework provides a simple greedy algorithm based AI , and it is easy to expand
+*Each map is a scene, and maps can be concatenated
+*Game archiving using EasySave3 plugin
+* UI scheme uses Unity's native UGUI
+* Use default rendering pipeline, cartoon rendering style (considering the upgrading to URP , not yet complete)
+*The Motion Management section makes extensive use of the Animation plug-in as well as the unity native AnimatorController scheme
+*Use Addressable for asset bundle and loading
+*UniTask-based asynchronous programming schemes are widely used in this project for logical concatenation and to prevent large callback nesting
+*We used third-party libraries on asset stores for the martial arts effects, so if you want to use them, buy them!
 
-* 核心流程使用脚本驱动，目前支持lua和可视化图编辑两种模式，很方便编程扩展指令
-* 逻辑配置数据使用ScriptableObject存储，并提供基于ODIN的可视化编辑环境，配置数据在Editor运行时可以所见即所得编辑，不需要重启游戏
-* 为战棋模式，本框架提供一套简单的基于贪心算法的AI，易于扩展
-* 每个地图为一个场景，地图间可以串接
-* 游戏存档使用EasySave3插件
-* UI方案使用Unity原生的UGUI
-* 使用默认渲染管线，卡通渲染风格（考虑升级到URP管线，尚未完成）
-* 动作管理部分大量使用Animancer插件，亦使用unity原生AnimatorController方案
-* 资源打包和加载使用Addressable
-* 游戏中大量使用基于UniTask的异步编程方案来进行逻辑串接，以及防止大量回调嵌套
-* 技能特效使用了不少assetstore上的第三方库，如想使用，还请自行购买
 
 
 ## Documents Guide/Tutorial
@@ -88,10 +88,10 @@ Heros of Jin Yong 3D Remastered is an open world RPG game with turn-based battle
 
 ## Authorization Statement
 
-* 本项目素材一部分为社区自制，一部分为互联网上取得
-* 本项目遵循MIT协议，但[金庸群侠传3D重制版社区素材协议](https://github.com/jynew/jynew/tree/main/COMMUNITY_LICENSE_FOR_JYX2)描述了若干种在本项目中覆盖MIT协议情况，请仔细阅读
-* 项目中所包含外部插件源代码、资源和链接库等，如希望在其他场景使用，请务必确认符合其本身授权规范
-* 不遵守授权协议的产品和企业、个人都将被[耻辱榜](https://github.com/jynew/jynew/wiki/%E8%80%BB%E8%BE%B1%E6%A6%9C)记录在案
+* The assets in the projects are partially made by ourselves, the rest are obtained on the Internet. 
+* The project follows MIT protocol, but [Heros of Jin Yong 3D Remastered Community Assets Protocol](https://github.com/jynew/jynew/tree/main/COMMUNITY_LICENSE_FOR_JYX2) described several cases where the MIT protocol would be over ruined, please read it carefully. 
+* If you want to use the external plug-in source code, assets and link libraries contained in the project in other scenarios, be sure to confirm that they comply with their own authorization specifications
+* Products, enterprises and individuals that do not comply with the licensing agreement will be published on [Disgrace List](https://github.com/jynew/jynew/wiki/%E8%80%BB%E8%BE%B1%E6%A6%9C)
 
 ## Project Structure
 
